@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-11-19 09:30:38" Creator="toddw" Comments="" ID="69d296b74f6fe53eacee4101fe3ea528">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-02-08 07:45:01" Modified_Date="2026-12-05 10:33:58" Creator="toddw" Comments="" ID="44bfe03d3b272f779d091847eb349452">
   <Library_General_Settings>
     <Package_File_Name>CIF_Foundation_lib_Iceoryx</Package_File_Name>
-    <Library_Version>1.0.0.2</Library_Version>
+    <Library_Version>1.0.0.3</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\Iceoryx_LV</Library_Source_Folder>
     <Library_Output_Folder>..\..\..\builds\VIPM</Library_Output_Folder>
@@ -286,7 +286,7 @@ The code uses a compiled binary.  Windows requires the dll to be installed and L
         <Path>..\Iceoryx_LV\Pub Sub Raw</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>84ACE08891E8A97A12CE10397C6EF3D3</GUID>
+      <GUID>02D8974643CB9E7732DFC61354CBA0C3</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -517,7 +517,7 @@ The code uses a compiled binary.  Windows requires the dll to be installed and L
         <Path>..\Iceoryx_LV\Blackboard\Read Partial Raw.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>88EC80B2953F0B27BAE675F6953495FC</GUID>
+      <GUID>B62F84E93063849F6A506D6A755F42D0</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -650,7 +650,7 @@ The code uses a compiled binary.  Windows requires the dll to be installed and L
         <Path>..\Iceoryx_LV\PubSub\Raw\Read Publisher Info.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>BC09656D80242A3A22B69628F13F88AF</GUID>
+      <GUID>AB392A0980390ABD0FC0877135122F76</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -881,7 +881,7 @@ The code uses a compiled binary.  Windows requires the dll to be installed and L
         <Path>..\Iceoryx_LV\PubSub\CIF pcap\CIF Receive.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>C70AAA7923A07AE7377F4AC2E93DB016</GUID>
+      <GUID>9FE1E924833E852C5715DAF01B779E0D</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
